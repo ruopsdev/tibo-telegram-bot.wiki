@@ -4,7 +4,11 @@ Tibo.app - Theory of inventive based offers [@meteoritt](https://github.com/mete
 
 # tibo-telegram-bot
 
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=ruopsdev.tibo-telegram-bot)
+
 Telegram bot @albert_ai_bot (https://t.me/albert_ai_bot)
+
+HereStory: [https://github.com/ruopsdev/tibo-telegram-bot/commit/37a49632090e4b084a72a006aab2e288888f6e37](https://github.com/ruopsdev/tibo-telegram-bot/commit/37a49632090e4b084a72a006aab2e288888f6e37)
 
 Open Source Code (СПО): [https://github.com/ruopsdev/tibo-telegram-bot](https://github.com/ruopsdev/tibo-telegram-bot)
 
