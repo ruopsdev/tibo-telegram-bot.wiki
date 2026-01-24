@@ -8,6 +8,8 @@ Tibo.app - Theory of inventive based offers [@meteoritt](https://github.com/mete
 
 Telegram bot @albert_ai_bot (https://t.me/albert_ai_bot)
 
+HereStory: [https://github.com/ruopsdev/tibo-telegram-bot/commit/37a49632090e4b084a72a006aab2e288888f6e37](https://github.com/ruopsdev/tibo-telegram-bot/commit/37a49632090e4b084a72a006aab2e288888f6e37)
+
 Open Source Code (СПО): [https://github.com/ruopsdev/tibo-telegram-bot](https://github.com/ruopsdev/tibo-telegram-bot)
 
 # Git-Flow методология метрологии запуска фичеветок в кластере Kubernetes: [https://medium.com/ruopsdev/git-flow-presentation-b80643390888?source=collection_home_page----925f883655a3-----0-----------------------------------](https://medium.com/ruopsdev/git-flow-presentation-b80643390888?source=collection_home_page----925f883655a3-----0-----------------------------------)
