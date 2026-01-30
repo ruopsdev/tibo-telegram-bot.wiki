@@ -1,3 +1,5 @@
+Welcome to the tibo-telegram-bot wiki!
+
 Tibo.app - Theory of inventive based offers [@meteoritt](https://github.com/meteoritt)
 
 # tibo-telegram-bot
@@ -5,6 +7,8 @@ Tibo.app - Theory of inventive based offers [@meteoritt](https://github.com/mete
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=ruopsdev.tibo-telegram-bot)
 
 Telegram bot @albert_ai_bot (https://t.me/albert_ai_bot)
+
+HereStory: [https://github.com/ruopsdev/tibo-telegram-bot/commit/37a49632090e4b084a72a006aab2e288888f6e37](https://github.com/ruopsdev/tibo-telegram-bot/commit/37a49632090e4b084a72a006aab2e288888f6e37)
 
 Open Source Code (СПО): [https://github.com/ruopsdev/tibo-telegram-bot](https://github.com/ruopsdev/tibo-telegram-bot)
 
@@ -18,6 +22,8 @@ Open Source Code (СПО): [https://github.com/ruopsdev/tibo-telegram-bot](https
 * Tables 1 (Таблица One):
 
 # Для Windows (win):
+
+* Win + ; - смайлы/😊смайлики иски (smiles loyer law #1)
 
 * Ctrl+C – копирование (copy)
 
@@ -72,3 +78,13 @@ Sign (Подпись): стерхов 你會說中文嗎？- ни хуу шуа 
 **ALERT**: Ищу коллег для стартапа по написанию кода платформы Joker (codename RED.L), основанной на Topalias: [https://github.com/ruopsdev/topalias](https://github.com/ruopsdev/topalias)
 
 Я автор книги про Linux: https://github.com/meteoritt/gentleman (если надо настроить домашний компьютер на Windows с WSL – Windows Subsystem Linux под выполнение пет-проджектов, хобби, проектов)
+
+[License NoBSD](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License) always passed forked: [https://github.com/ruopsdev/tibo-telegram-bot](https://github.com/ruopsdev/tibo-telegram-bot)
+
+[License NoBSD](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License) always passed forked: [https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License)
+
+# License
+
+[NoBSD](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License): [https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License)
+
+[NoBSD License](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License): [https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License)
