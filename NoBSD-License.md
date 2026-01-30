@@ -79,6 +79,8 @@ Sign (Подпись): стерхов 你會說中文嗎？- ни хуу шуа 
 
 Я автор книги про Linux: https://github.com/meteoritt/gentleman (если надо настроить домашний компьютер на Windows с WSL – Windows Subsystem Linux под выполнение пет-проджектов, хобби, проектов)
 
+[License NoBSD](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License) always passed forked: [https://github.com/ruopsdev/tibo-telegram-bot](https://github.com/ruopsdev/tibo-telegram-bot)
+
 [License NoBSD](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License) always passed forked: [https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License](https://github.com/ruopsdev/tibo-telegram-bot/wiki/NoBSD-License)
 
 # License
