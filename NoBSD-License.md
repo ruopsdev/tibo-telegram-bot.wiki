@@ -23,6 +23,8 @@ Open Source Code (СПО): [https://github.com/ruopsdev/tibo-telegram-bot](https
 
 # Для Windows (win):
 
+* Win + ; - смайлы/😊смайлики иски (smiles loyer law #1)
+
 * Ctrl+C – копирование (copy)
 
 * Win+V – менеджер буфера обмена
